@@ -1,0 +1,18 @@
+# Endstone Combat Cooldown — налаштування
+
+# Скільки секунд після удару телепорт недоступний (кожен новий удар оновлює таймер)
+cooldown_seconds = 30
+# Чи отримує кулдаун і той, хто б'є
+tag_attacker = true
+# Чи вмикають кулдаун удари мобів
+include_mobs = false
+# Показувати таймер бою над хотбаром
+show_timer = true
+
+[messages]
+prefix = "§8[§cБій§8]§r "
+tagged = "§cВи в бою! Телепорт недоступний §f{seconds} с§c."
+queued = "§eВи в бою. Телепорт відбудеться через §f{seconds} с§e."
+left = "§aВи вийшли з бою."
+timer = "§cБій: §f{seconds} с"
+timer_queued = "§cБій: §f{seconds} с §8| §eтелепорт очікує"
