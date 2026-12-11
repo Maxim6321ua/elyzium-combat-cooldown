@@ -7,6 +7,9 @@ name = "endstone-combat-cooldown"
 version = "1.0.0"
 description = "Кулдаун телепортації після удару: телепорт відбувається, коли бій закінчиться"
 requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Maxim6321ua (Timoxa Craft Studio)" }]
 dependencies = ["endstone>=0.11.0"]
 
 [project.entry-points.endstone]
